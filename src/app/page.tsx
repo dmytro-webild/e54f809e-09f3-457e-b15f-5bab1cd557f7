@@ -56,15 +56,15 @@ export default function LandingPage() {
       description="Exclusive underground designs for the bold."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-posing-night-with-flash_23-2150204460.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-posing-night-with-flash_23-2150204460.jpg?_wi=1",
           imageAlt: "streetwear hoodie black",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-girl-posing-outdoors_23-2148499586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-girl-posing-outdoors_23-2148499586.jpg?_wi=1",
           imageAlt: "baggy jeans streetwear",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-orange-sweatshirt-poses-roof-building-city-center_1153-4958.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-orange-sweatshirt-poses-roof-building-city-center_1153-4958.jpg?_wi=1",
           imageAlt: "tracksuit urban streetwear",
         },
         {
@@ -166,7 +166,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/abstract-black-design-cotton-textile_23-2147921562.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-posing-night-with-flash_23-2150204460.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-posing-night-with-flash_23-2150204460.jpg?_wi=2",
           imageAlt: "hoodie streetwear pink",
         },
         {
@@ -178,7 +178,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-being-creative_23-2148754130.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-girl-posing-outdoors_23-2148499586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-girl-posing-outdoors_23-2148499586.jpg?_wi=2",
           imageAlt: "hoodie streetwear pink",
         },
         {
@@ -190,7 +190,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/young-woman-with-skateboard_23-2148937849.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-orange-sweatshirt-poses-roof-building-city-center_1153-4958.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-orange-sweatshirt-poses-roof-building-city-center_1153-4958.jpg?_wi=2",
           imageAlt: "hoodie streetwear pink",
         },
       ]}
